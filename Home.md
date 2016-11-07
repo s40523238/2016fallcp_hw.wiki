@@ -49,7 +49,9 @@ ex:[s40523238](https://s40523238.github.io/)
 
 git clone 自己及參考的倉儲網址
 把參考資料複製到自己的資料夾中
+
 git config --global user.name "John Doe"
+
 git config --global user.email johndoe@example.com
 
 # 教學網站
