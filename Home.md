@@ -45,6 +45,12 @@ ex:[s40523238](https://s40523238.github.io/)
 
  [Vimeo上傳視頻](https://vimeo.com/user24079973) (虎尾科大機械設計工程)
 
+# github 近端改版
+
+git clone 自己及參考的倉儲網址
+把參考資料複製到自己的資料夾中
+
+
 # 教學網站
 
 [2016Fall 機械設計主題教學](https://mdecourse.github.io/2016fallcpb/blog/2016fall-ji-jie-she-ji-zhu-ti-jiao-xue.html)
