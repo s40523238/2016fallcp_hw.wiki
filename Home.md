@@ -50,15 +50,25 @@ ex:[s40523238](https://s40523238.github.io/)
 git clone 自己及參考的倉儲網址
 
 上傳
+
 cd 自己資料夾名稱
+
 git branch         *確認分支*
+
 git checkout 分支名稱       *變更分支*
+
 git add -A
+
 git config --global user.name "可自訂名稱"
+
 git config --global user.email 辦git的電子信箱
+
 git commit -m "可自訂名稱"
+
 git push
+
 輸入電子信箱
+
 再輸入git密碼
 
 上傳完成
